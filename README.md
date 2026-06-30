@@ -1,5 +1,5 @@
 # PROJECT-3
-docker-file
+
 ## Overview
 
 `PROJECT-3` is a lightweight Docker-based static website deployment project. It uses `nginx` served through Docker Compose to expose a simple HTML page and includes `watchtower` for automated container updates.
